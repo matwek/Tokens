@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"/>
+    <title>ProjectMatt</title>
+    <base href="./"/>
+    <link rel="icon" href="favicon.ico"/>
+</head>
+
+<body>
+    <div id="app">
+        <div id="loadingText">
+            <div class="center">
+                <div class="dot-parent">
+                    <div class="dot-pseudo"></div>
+                    <div class="dot-gathering"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Blazor shows this when the runtime fails to load or throws outside the game loop (which has its own message) -->
+    <div id="blazor-error-ui" onclick="location.reload()">Something went wrong and the game stopped.<br/><br/>Tap to reload.</div>
+    <noscript><div id="noscript-error">The game needs JavaScript enabled.</div></noscript>
+    <link rel="stylesheet" href="style.css">
+    <script type="importmap">{
+  "imports": {
+    "./_framework/blazor.webassembly.js": "./_framework/blazor.webassembly.958z1vx7fr.js",
+    "./_framework/dotnet.native.js": "./_framework/dotnet.native.cpetqb1vt6.js",
+    "./_framework/dotnet.runtime.js": "./_framework/dotnet.runtime.5nc8i5dl74.js",
+    "./_framework/dotnet.js": "./_framework/dotnet.wxh1mc9tuy.js"
+  },
+  "scopes": {},
+  "integrity": {
+    "./_framework/blazor.webassembly.958z1vx7fr.js": "sha256-A59Tr9HqEhHMu8kU7kruLI9ayw5MRS6Lvc6z7jCbghk=",
+    "./_framework/blazor.webassembly.js": "sha256-A59Tr9HqEhHMu8kU7kruLI9ayw5MRS6Lvc6z7jCbghk=",
+    "./_framework/dotnet.js": "sha256-FGdPHpHMvpUwydfqzqK+3BIBgbdkWQnBfo3U2rN0S2M=",
+    "./_framework/dotnet.native.cpetqb1vt6.js": "sha256-UNrtkRRAdLvdjYGz+paNonvu9R3li7wpjcxSWWonMJo=",
+    "./_framework/dotnet.native.js": "sha256-UNrtkRRAdLvdjYGz+paNonvu9R3li7wpjcxSWWonMJo=",
+    "./_framework/dotnet.runtime.5nc8i5dl74.js": "sha256-/3dBg9sj1yLD3h0PDMHnNUXWs/2zWwIMEzom1Xz3Q40=",
+    "./_framework/dotnet.runtime.js": "sha256-/3dBg9sj1yLD3h0PDMHnNUXWs/2zWwIMEzom1Xz3Q40=",
+    "./_framework/dotnet.wxh1mc9tuy.js": "sha256-FGdPHpHMvpUwydfqzqK+3BIBgbdkWQnBfo3U2rN0S2M="
+  }
+}</script>
+    <script src="_framework/blazor.webassembly.958z1vx7fr.js"></script>
+</body>
+
+</html>
